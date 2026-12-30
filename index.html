@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Sitio oficial de CRONEX. Música, contenido y redes oficiales.">
+  <title>CRONEX — Music Official</title>
+
+  <!-- style.css = estructura y diseño base -->
+  <!-- styles.css = efectos, animaciones y responsive -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="shell nav">
+      <a class="brand" href="#inicio">CRONEX <span>MUSIC</span></a>
+
+      <div class="nav-tools">
+        <button class="soundBtn" id="soundBtn" type="button" aria-pressed="true"
+          aria-label="Desactivar sonido de clic" title="Sonido activado">♫</button>
+        <button class="menuBtn" id="menuBtn" type="button" aria-label="Abrir menú"
+          aria-expanded="false">☰</button>
+      </div>
+
+      <nav class="navlinks" id="navlinks" aria-label="Navegación principal">
+        <a href="#inicio" class="active">Inicio</a>
+        <a href="#presentacion">Presentación</a>
+        <a href="#musica">Música</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#redes">Redes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="shell hero reveal" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow">Sitio oficial · México</div>
+        <h1>CRONEX<br><span></span></h1>
+        <p class="intro">
+          Artista, productor musical y creador de contenido. Explorando nuevas ideas,
+          creando experiencias y compartiendo mi universo creativo.
+        </p>
+        <div class="role">ARTIST / MUSIC PRODUCER / CREATOR</div>
+        <div class="actions">
+          <a class="btn primary" href="#musica">Explorar música ↗</a>
+          <a class="btn ghost" href="#presentacion">Conocer más</a>
+        </div>
+      </div>
+
+      <div class="portrait tilt-card" id="profilePortrait">
+        <img class="portrait-photo" id="profilePhoto"
+          src="assets/Photos/photo.jpeg" alt="Foto de perfil de CRONEX">
+        <div class="portrait-inner"></div>
+        <div class="portrait-tag">El Amor Es Una Novela</div>
+        <span class="video-indicator"><i></i> CRONEX</span>
+      </div>
+    </section>
+
+    <!-- PRESENTACIÓN -->
+    <section class="section reveal" id="presentacion">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <div class="kicker">02 / Presentación</div>
+            <h2>Mi universo creativo.</h2>
+          </div>
+          <p class="section-copy">
+            Un espacio para compartir música, ideas y proyectos. Una identidad que evoluciona
+            con cada nueva creación.
+          </p>
+        </div>
+
+        <div class="banner tilt-card" id="banner">
+          <video id="bannerVideo" muted loop playsinline preload="auto"></video>
+          <div class="banner-image" id="bannerImage"></div>
+          <div class="banner-shade"></div>
+          <div class="banner-note">CINEMATIC MOTION · LOOP</div>
+          <div class="banner-content">
+            <div class="eyebrow">Bienvenido a mi espacio</div>
+            <h3>Ideas que toman forma.</h3>
+            <p>Música, creatividad y entretenimiento en un mismo lugar.</p>
+          </div>
+          <button class="banner-toggle" id="bannerToggle" type="button"
+            aria-label="Pausar vídeo" title="Pausar vídeo">Ⅱ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÚSICA -->
+    <section class="section reveal" id="musica">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <div class="kicker">03 / Música</div>
+            <h2>Lanzamientos y sonidos.</h2>
+          </div>
+          <p class="section-copy">
+            Descubre mis canciones y escucha los lanzamientos en las plataformas oficiales.
+          </p>
+        </div>
+
+        <div class="music-grid">
+          <article class="music-card tilt-card reveal-item" data-release="0">
+            <div class="cover cover-one"><small>CRONEX · SINGLE</small></div>
+            <div class="track-info">
+              <div><h3>Próximo lanzamiento</h3><p>Album por confirmar</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="1">
+            <div class="cover cover-one"><small>2026 · Single · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Suerte Con Él</h3><p>Explora mis canciones</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="2">
+            <div class="cover cover-two"><small>2026 · Single · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>No Vuelvas Jamás</h3><p>Explora mis canciones</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="3">
+            <div class="cover cover-two"><small>2027 · EP · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Mi Realidad</h3><p>Explora mis canciones</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="4">
+            <div class="cover cover-two"><small>2027 · Album · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Mientras Dormía</h3><p>Versión Deluxe</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="5">
+            <div class="cover cover-two"><small>2026 · Album · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Una Corona</h3><p>Version Deluxe</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="6">
+            <div class="cover cover-two"><small>2027 · Album · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>El Legado de Ayer</h3><p>Version Deluxe</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="7">
+            <div class="cover cover-two"><small>2027 · Album · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Mi Único Ahnelo</h3><p>Version Deluxe</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="8">
+            <div class="cover cover-two"><small>2027 · EP · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Frecuencia Viva</h3><p>Exclusive CRONEX</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="9">
+            <div class="cover cover-three"><small>2027 · Album · CRONEX</small></div>
+            <div class="track-info">
+              <div><h3>Kilometros y Madrugadas</h3><p>Ultimo Lanzamiento</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="10">
+            <div class="cover cover-three"><small>2026 · EP · MX IDAVEX</small></div>
+            <div class="track-info">
+              <div><h3>Sombras En El Barrio</h3><p>Colaboración</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="11">
+            <div class="cover cover-three"><small>2027 · Album · CONEXIÓN MUSIC</small></div>
+            <div class="track-info">
+              <div><h3>Frecuencia Viva</h3><p>Colaboración</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="12">
+            <div class="cover cover-three"><small>SoundtTracks</small></div>
+            <div class="track-info">
+              <div><h3>Music Mexíco</h3><p>Colaboración</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+          <article class="music-card tilt-card reveal-item" data-release="13">
+            <div class="cover cover-three"><small>SoundtTracks</small></div>
+            <div class="track-info">
+              <div><h3>Music Latam</h3><p>Colaboración</p></div>
+              <button class="play release-link disabled" aria-label="Enlace no añadido"
+                data-link="" disabled>↗</button>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="actions">
+          <a class="btn primary"
+            href="https://open.spotify.com/intl-es/artist/30nHypf8YlzRIJ9pfI3s6R"
+            target="_blank" rel="noopener">Escuchar en Spotify ↗</a>
+          <a class="btn ghost"
+            href="https://www.youtube.com/channel/UCwnhLQyqr56Hd7Ckfcreh6w"
+            target="_blank" rel="noopener">Ver en YouTube ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENIDO -->
+    <section class="section reveal" id="contenido">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <div class="kicker">04 / Contenido</div>
+            <h2>En pantalla.</h2>
+          </div>
+          <p class="section-copy">Una selección de vídeos, proyectos y momentos del canal.</p>
+        </div>
+
+        <div class="embed-grid">
+          <div class="video-preview tilt-card reveal-item">
+            <div class="video-frame youtube-frame" id="youtubePreview"
+              aria-label="Vista previa automática de YouTube">
+              <div class="youtube-placeholder">
+                <span class="ytplay">▶</span>
+                <span>Configura tu enlace de YouTube</span>
+              </div>
+            </div>
+            <div class="preview-title" id="youtubeTitle">Vídeo destacado</div>
+            <p class="preview-sub" id="youtubeSubtitle">Vista previa automática · YouTube</p>
+          </div>
+
+          <div class="spotify-preview tilt-card reveal-item">
+            <div class="spotify-box">
+              <div class="eyebrow">Escucha y descubre</div>
+              <h3>Mi música,<br>en Spotify.</h3>
+              <p class="preview-sub">Encuentra mis lanzamientos y novedades.</p>
+              <a class="btn spotify-button"
+                href="https://open.spotify.com/intl-es/artist/30nHypf8YlzRIJ9pfI3s6R"
+                target="_blank" rel="noopener">Abrir Spotify ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDES -->
+    <section class="section reveal" id="redes">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <div class="kicker">05 / Conecta</div>
+            <h2>Encuéntrame en redes.</h2>
+          </div>
+          <p class="section-copy">Sigue mis proyectos y próximos lanzamientos.</p>
+        </div>
+
+        <div class="social-grid">
+          <a class="social tilt-card reveal-item" data-social="youtube"
+            href="https://www.youtube.com/@CRONEXRM" target="_blank" rel="noopener">
+            <span class="social-icon social-youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="5" width="22" height="14" rx="4" fill="#ff0033"/><path d="M10 9l6 3-6 3z" fill="#fff"/></svg></span>
+            <span><strong>YouTube</strong><small>Canal principal</small></span>
+          </a>
+          <a class="social tilt-card reveal-item" data-social="instagram"
+            href="https://www.instagram.com/cronexrm" target="_blank" rel="noopener">
+            <span class="social-icon social-instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="18" cy="6" r="1.2" fill="#fff"/></svg></span>
+            <span><strong>Instagram</strong><small>Fotos y novedades</small></span>
+          </a>
+          <a class="social tilt-card reveal-item" data-social="facebook"
+            href="https://www.facebook.com/CRONEXRM" target="_blank" rel="noopener">
+            <span class="social-icon social-facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M14.7 22v-8h2.7l.4-3h-3.1V9.2c0-.9.3-1.5 1.6-1.5h1.7V5.1c-.3-.1-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3V11H8.5v3h2.8v8z" fill="#fff"/></svg></span>
+            <span><strong>Facebook</strong><small>Comunidad y noticias</small></span>
+          </a>
+          <a class="social tilt-card reveal-item" data-social="tiktok"
+            href="https://www.tiktok.com/@cronexmusic" target="_blank" rel="noopener">
+            <span class="social-icon social-tiktok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a4.7 4.7 0 1 1-4.7-4.7v3.1a1.6 1.6 0 1 0 1.6 1.6V3z" fill="#fff"/></svg></span>
+            <span><strong>TikTok</strong><small>Clips y entretenimiento</small></span>
+          </a>
+          <a class="social tilt-card reveal-item" data-social="x"
+            href="https://x.com/SoyCristianRMx" target="_blank" rel="noopener">
+            <span class="social-icon social-x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.5L6.3 22H3.2l7.3-8.4L2.8 2h6.4l4.5 5.9zm-1.1 17.9h1.7L8.2 4H6.4z" fill="#fff"/></svg></span>
+            <span><strong>X</strong><small>Actualizaciones</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong>CRONEX</strong>
+        <div>© <span id="year"></span> Conexión Studios. Todos los derechos reservados.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#musica">Música</a>
+        <a href="#redes">Redes sociales</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/functions.js" defer></script>
+</body>
+</html>
